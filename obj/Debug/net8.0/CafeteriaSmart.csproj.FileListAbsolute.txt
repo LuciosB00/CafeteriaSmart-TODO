@@ -1,0 +1,14 @@
+C:\Users\lucio\Downloads\CafeteriaSmart-TODO\CafeteriaSmart-TODO\bin\Debug\net8.0\CafeteriaSmart.exe
+C:\Users\lucio\Downloads\CafeteriaSmart-TODO\CafeteriaSmart-TODO\bin\Debug\net8.0\CafeteriaSmart.deps.json
+C:\Users\lucio\Downloads\CafeteriaSmart-TODO\CafeteriaSmart-TODO\bin\Debug\net8.0\CafeteriaSmart.runtimeconfig.json
+C:\Users\lucio\Downloads\CafeteriaSmart-TODO\CafeteriaSmart-TODO\bin\Debug\net8.0\CafeteriaSmart.dll
+C:\Users\lucio\Downloads\CafeteriaSmart-TODO\CafeteriaSmart-TODO\bin\Debug\net8.0\CafeteriaSmart.pdb
+C:\Users\lucio\Downloads\CafeteriaSmart-TODO\CafeteriaSmart-TODO\obj\Debug\net8.0\CafeteriaSmart.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lucio\Downloads\CafeteriaSmart-TODO\CafeteriaSmart-TODO\obj\Debug\net8.0\CafeteriaSmart.AssemblyInfoInputs.cache
+C:\Users\lucio\Downloads\CafeteriaSmart-TODO\CafeteriaSmart-TODO\obj\Debug\net8.0\CafeteriaSmart.AssemblyInfo.cs
+C:\Users\lucio\Downloads\CafeteriaSmart-TODO\CafeteriaSmart-TODO\obj\Debug\net8.0\CafeteriaSmart.csproj.CoreCompileInputs.cache
+C:\Users\lucio\Downloads\CafeteriaSmart-TODO\CafeteriaSmart-TODO\obj\Debug\net8.0\CafeteriaSmart.dll
+C:\Users\lucio\Downloads\CafeteriaSmart-TODO\CafeteriaSmart-TODO\obj\Debug\net8.0\refint\CafeteriaSmart.dll
+C:\Users\lucio\Downloads\CafeteriaSmart-TODO\CafeteriaSmart-TODO\obj\Debug\net8.0\CafeteriaSmart.pdb
+C:\Users\lucio\Downloads\CafeteriaSmart-TODO\CafeteriaSmart-TODO\obj\Debug\net8.0\CafeteriaSmart.genruntimeconfig.cache
+C:\Users\lucio\Downloads\CafeteriaSmart-TODO\CafeteriaSmart-TODO\obj\Debug\net8.0\ref\CafeteriaSmart.dll
